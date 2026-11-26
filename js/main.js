@@ -40,7 +40,7 @@ menuBtn.addEventListener('click', (e) => { e.stopPropagation(); setMenu(!navLink
 navLinks.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
 
 /* Theme: light/dark toggle + accent palette */
-const SWATCH_COLORS = { forest: '#2a6049', ocean: '#1560a8', violet: '#5b3fc8', rose: '#b53048', amber: '#9e6010', slate: '#2c5080', mono: '#555555' };
+const SWATCH_COLORS = { blue: '#0071e3', green: '#30d158', indigo: '#5856d6', purple: '#bf5af2', pink: '#ff375f', orange: '#ff9f0a', graphite: '#1d1d1f' };
 const paletteBtn = document.getElementById('paletteBtn');
 const palettePop = document.getElementById('palettePop');
 const swatchWrap = document.getElementById('swatches');
